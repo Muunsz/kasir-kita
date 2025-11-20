@@ -14,7 +14,7 @@ class TransaksiPolicy
 
     public function update(User $user, Transaksi $transaksi): bool
     {
-        // Admin can always update, kasir can only update their own finalized transactions
-        return $user && ($user->isAdmin() || ($user->id === $transaksi->user_id && !$transaksi->is_finalized));
+        // Only admin can update transactions. Kasir role cannot edit transactions.
+        return $user && $user->isAdmin();
     }
 }

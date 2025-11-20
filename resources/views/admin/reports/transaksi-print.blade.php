@@ -250,18 +250,7 @@
             </div>
         </div>
 
-        <!-- Status -->
-        <div style="text-align: center; font-size: 11px; margin-bottom: 10px;">
-            @if($transaksi->is_finalized)
-                <span style="background: #4CAF50; color: white; padding: 3px 8px; border-radius: 3px;">
-                    ✓ SELESAI
-                </span>
-            @else
-                <span style="background: #FFC107; color: white; padding: 3px 8px; border-radius: 3px;">
-                    PENDING
-                </span>
-            @endif
-        </div>
+        <!-- Status removed from printed struk as requested -->
 
         <!-- Footer -->
         <div class="footer">

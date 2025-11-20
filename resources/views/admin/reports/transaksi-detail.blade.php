@@ -22,9 +22,7 @@
                         <h2 class="text-2xl font-bold text-gray-900">Transaksi #{{ str_pad($transaksi->id, 6, '0', STR_PAD_LEFT) }}</h2>
                         <p class="text-gray-600 text-sm mt-2">{{ $transaksi->tanggal_transaksi->format('d M Y H:i:s') }}</p>
                     </div>
-                    <span class="px-4 py-2 rounded-full text-sm font-bold @if($transaksi->is_finalized) bg-green-100 text-green-700 @else bg-yellow-100 text-yellow-700 @endif">
-                        @if($transaksi->is_finalized) Selesai @else Pending @endif
-                    </span>
+                    <!-- Status removed as requested -->
                 </div>
 
                 <div class="grid grid-cols-2 gap-6 pt-6 border-t border-blue-200">

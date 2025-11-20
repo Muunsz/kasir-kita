@@ -192,16 +192,7 @@
                     </div>
                 </div>
 
-                <!-- Status Card -->
-                <div class="bg-blue-50 rounded-2xl border border-blue-200 p-6">
-                    <p class="text-xs font-bold text-gray-600 uppercase tracking-wider mb-2">Status</p>
-                    <p class="text-sm text-blue-700 bg-blue-100 px-3 py-2 rounded font-semibold text-center">
-                        Dalam Penyuntingan
-                    </p>
-                    <p class="text-xs text-gray-600 mt-3 text-center">
-                        Transaksi dapat diubah kapan saja
-                    </p>
-                </div>
+                <!-- Status card removed from edit view as per request -->
             </div>
         </div>
 
